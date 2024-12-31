@@ -34,4 +34,4 @@ There are several memory allocators available on GitHub
 
 ### mimalloc 
 - [mimalloc 實作機制和改善](https://hackmd.io/@jserv/BynrpV0eB)
-
+- [實作高效記憶體配置器](https://hackmd.io/@sysprog/HkNR4RVrn#Linux-%E6%A0%B8%E5%BF%83%E5%B0%88%E9%A1%8C-%E5%AF%A6%E4%BD%9C%E9%AB%98%E6%95%88%E8%A8%98%E6%86%B6%E9%AB%94%E9%85%8D%E7%BD%AE%E5%99%A8)
