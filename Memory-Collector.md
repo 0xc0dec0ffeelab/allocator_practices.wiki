@@ -21,15 +21,15 @@ There are several memory allocators available on GitHub
    - A high-performance memory allocator developed by Microsoft.
    - Focuses on reducing fragmentation and improving the efficiency of memory usage.
 
-5. **[slab allocator](https://github.com/akheron/slab-allocator)**:
+5. **[slab allocator](https://en.wikipedia.org/wiki/Slab_allocation)**:
    - A slab allocator that works with fixed-size memory chunks.
    - Slab allocators are especially good for reducing fragmentation in specific use cases.
 
-6. **[dlmalloc](https://github.com/edwinb/dlmalloc)**:
+6. **[dlmalloc](https://github.com/ennorehling/dlmalloc)**:
    - Doug Lea's malloc (dlmalloc) is a well-known and widely used memory allocator.
    - It is designed to be efficient for both single-threaded and multithreaded programs.
 
-7. **[buddy-system allocator](https://github.com/chase-seibert/buddy-system)**:
+7. **[buddy-system allocator](https://en.wikipedia.org/wiki/Buddy_memory_allocation)**:
    - An implementation of the buddy memory allocation system, a binary tree-based allocator often used in kernel memory management.
 
 ### mimalloc 
