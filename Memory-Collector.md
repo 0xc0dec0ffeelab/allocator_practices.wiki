@@ -1,4 +1,3 @@
-## Refernces
 - [writing-a-memory-allocator@dmitrysoshnikov](http://dmitrysoshnikov.com/compilers/writing-a-memory-allocator/)
 - [writing-a-pool-allocator(focused on different strategies of the Free-list allocation)@dmitrysoshnikov](http://dmitrysoshnikov.com/compilers/writing-a-pool-allocator)
 
