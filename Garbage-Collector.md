@@ -1,1 +1,2 @@
-[essentials-of-garbage-collectors@udemy](https://www.udemy.com/course/essentials-of-garbage-collectors)
+- [essentials-of-garbage-collectors@udemy](https://www.udemy.com/course/essentials-of-garbage-collectors)
+- [Writing a Mark-Sweep Garbage Collector@dmitrysoshnikov](http://dmitrysoshnikov.com/compilers/writing-a-mark-sweep-garbage-collector/)
