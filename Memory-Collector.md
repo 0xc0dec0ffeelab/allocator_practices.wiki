@@ -2,5 +2,36 @@
 - [writing-a-pool-allocator(focused on different strategies of the Free-list allocation)@dmitrysoshnikov](http://dmitrysoshnikov.com/compilers/writing-a-pool-allocator)
 - [Xmalloc@udemy](https://www.udemy.com/course/os-project-lmm)
 
+
+There are several memory allocators available on GitHub
+
+1. **[jemalloc](https://github.com/jemalloc/jemalloc)**:
+   - A general-purpose memory allocator with an emphasis on performance and scalability.
+   - Known for its efficiency in multithreaded programs and fine-tuned for systems with high concurrency.
+
+2. **[tcmalloc](https://github.com/google/tcmalloc)**:
+   - Google's thread-caching malloc, designed for high-performance allocation and deallocation.
+   - Frequently used in Google's infrastructure for its low latency and scalability.
+
+3. **[rpmalloc](https://github.com/mjansson/rpmalloc)**:
+   - A modern allocator designed for real-time and low-latency systems.
+   - It provides a lock-free memory management approach.
+
+4. **[mimalloc](https://github.com/microsoft/mimalloc)**:
+   - A high-performance memory allocator developed by Microsoft.
+   - Focuses on reducing fragmentation and improving the efficiency of memory usage.
+
+5. **[slab allocator](https://github.com/akheron/slab-allocator)**:
+   - A slab allocator that works with fixed-size memory chunks.
+   - Slab allocators are especially good for reducing fragmentation in specific use cases.
+
+6. **[dlmalloc](https://github.com/edwinb/dlmalloc)**:
+   - Doug Lea's malloc (dlmalloc) is a well-known and widely used memory allocator.
+   - It is designed to be efficient for both single-threaded and multithreaded programs.
+
+7. **[buddy-system allocator](https://github.com/chase-seibert/buddy-system)**:
+   - An implementation of the buddy memory allocation system, a binary tree-based allocator often used in kernel memory management.
+
 ### mimalloc 
 - [mimalloc 實作機制和改善](https://hackmd.io/@jserv/BynrpV0eB)
+
