@@ -1,7 +1,7 @@
 - [writing-a-memory-allocator@dmitrysoshnikov](http://dmitrysoshnikov.com/compilers/writing-a-memory-allocator/)
 - [writing-a-pool-allocator(focused on different strategies of the Free-list allocation)@dmitrysoshnikov](http://dmitrysoshnikov.com/compilers/writing-a-pool-allocator)
 - [Xmalloc@udemy](https://www.udemy.com/course/os-project-lmm)
-
+- [malloc tutorial](https://danluu.com/malloc-tutorial/)
 
 There are several memory allocators available on GitHub
 
