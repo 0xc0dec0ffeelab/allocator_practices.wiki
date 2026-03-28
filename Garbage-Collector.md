@@ -1,3 +1,4 @@
 - [essentials-of-garbage-collectors@udemy](https://www.udemy.com/course/essentials-of-garbage-collectors)
 - [Writing a Mark-Sweep Garbage Collector@dmitrysoshnikov](http://dmitrysoshnikov.com/compilers/writing-a-mark-sweep-garbage-collector/)
 - [implement Memory Leak Detector (MLD)@udemy](https://www.udemy.com/course/memory-leak-detector)
+- [green tea collector in Go](https://go.dev/blog/greenteagc)
